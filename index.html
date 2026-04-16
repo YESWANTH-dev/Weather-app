@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Pro Weather App</title>
+  <link rel="stylesheet" href="style.css">
+
+  <!-- Chart.js -->
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+
+<div class="container">
+
+  <!-- Top Bar -->
+  <div class="top-bar">
+    <span class="icon">🔍</span>
+    <input type="text" id="cityInput" placeholder="Search city...">
+    <button onclick="searchCity()">Search</button>
+    <button onclick="toggleTheme()">🌙</button>
+  </div>
+
+  <!-- Recent Searches -->
+  <div id="recent" class="recent"></div>
+
+  <!-- Main Weather -->
+  <div class="card main-card">
+    <h2 id="location">Loading...</h2>
+    <h1 id="temp">--°C</h1>
+    <p id="desc"></p>
+  </div>
+
+  <!-- Details -->
+  <div class="card details">
+    <div>Wind: <span id="wind"></span></div>
+    <div>Humidity: <span id="humidity"></span></div>
+  </div>
+
+  <!-- Chart -->
+  <div class="card">
+    <canvas id="chart"></canvas>
+  </div>
+
+  <!-- Forecast -->
+  <div class="forecast" id="forecast"></div>
+  <div class="footer">
+    <p>© 2026 WeatherX • Real-time Weather Experience</p>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
